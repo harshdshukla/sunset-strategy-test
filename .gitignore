@@ -38,3 +38,8 @@ next-env.d.ts
 
 .vercel
 .env*
+
+reference_original.xlsx
+.env.local
+.env.local.bak
+README_orig.md
